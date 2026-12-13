@@ -1,0 +1,136 @@
+/* Fieldnotes | Base typography and page width */
+body {
+  margin: 0 auto;
+  width: min(88%, 58rem);
+  background: #faf9ef;
+  color: #153b31;
+  font: 1.1rem/1.6 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+header {
+  padding: 1.2rem 0;
+  border-bottom: 2px solid;
+}
+header strong { font: bold 1.6rem Georgia, serif; }
+header span { display: block; }
+header span, .eyebrow {
+  font: bold .83rem/1.7 monospace;
+  color: #346339;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+main { padding: 2.5rem 0; }
+p { max-width: 54ch; margin: 0; }
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  line-height: 1.08;
+  margin: .22em 0 .5em;
+}
+h1 { font-size: clamp(2.4rem, 7vw, 5rem); letter-spacing: -.04em; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.55rem; }
+.intro { font-size: 1.25rem; }
+footer { padding: 1.5rem 0 2rem; border-top: 1px solid; }
+
+/* Week 2 | The browser requests the illustration separately. */
+img {
+  display: block;
+  width: 100%;
+  height: clamp(10rem, 31vw, 18rem);
+  object-fit: cover;
+  object-position: 50% 47%;
+  margin-top: 1.6rem;
+}
+
+/* Week 3 | A fragment link takes the reader to the route section. */
+a { color: #22583b; text-underline-offset: .22em; }
+nav { margin-top: .8rem; }
+section { margin-top: 2.4rem; }
+article { margin-top: 1rem; }
+
+/* Week 4 | Inspect the content, padding, border and margin on an article.
+   The class rule wins over the later element rule. Try removing the class. */
+.trail {
+  box-sizing: border-box;
+  padding: 1.25rem;
+  border: 1px solid #92a788;
+  border-top: .3rem solid #376644;
+  background: #e7efdb;
+}
+article { background: #fff; }
+.duration { color: #28543a; font-weight: bold; margin-top: .8rem; }
+
+/* Week 5 | One column first. Flexbox wraps the masthead when space runs out. */
+header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 2rem;
+  align-items: baseline;
+}
+.routes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+}
+.routes article { margin: 0; }
+
+@media (min-width: 44rem) {
+  .routes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Week 6 | A visible label, a large focus ring and generous spacing. */
+:focus-visible { outline: .2rem solid #8a390e; outline-offset: .25rem; }
+label { display: block; font-weight: 700; margin-top: 1rem; }
+input {
+  display: block;
+  box-sizing: border-box;
+  width: min(100%, 24rem);
+  padding: .65rem;
+  border: 2px solid #43634c;
+  color: inherit;
+  background: white;
+  font: inherit;
+}
+
+/* Week 7 | All three bars start at zero and use the same 80-minute scale. */
+.trail { display: flex; flex-direction: column; }
+.trail .duration { margin-top: auto; padding-top: 1rem; }
+.scale { background: #cadabe; margin-top: .25rem; }
+.bar { display: block; height: .55rem; background: #28543a; }
+.short { width: 37.5%; }
+.medium { width: 62.5%; }
+.long { width: 100%; }
+
+/* Week 8 | The script writes the result of the time check here. */
+.result { font-weight: 650; margin-top: 1rem; }
+
+/* Week 9 | The input listener toggles this class on the preview. */
+.preview { margin-top: 1rem; padding-left: .8rem; border-left: .25rem solid #a2aa96; }
+.named { font-weight: 700; border-color: #245436; }
+button {
+  font: inherit;
+  font-weight: 700;
+  padding: .6rem 1.2rem;
+  border: 2px solid #173925;
+  background: #184932;
+  color: white;
+  cursor: pointer;
+  margin-top: 1rem;
+}
+button:hover { background: #102d22; }
+
+/* Week 10 | Error text explains the border change. */
+.error { color: #932817; font-weight: 650; }
+[aria-invalid="true"] { border-color: #932817; }
+
+/* Week 11 | Native disclosure controls work with a keyboard. */
+details { padding: 1rem; border-block: 1px solid #64826d; }
+summary { cursor: pointer; font-weight: 700; }
+details p { margin-top: .6rem; }
+
+/* Week 12 | Keep the return path and revision notes easy to scan. */
+.revision { margin-top: 1rem; }
+.revision p + p { margin-top: 1rem; }
