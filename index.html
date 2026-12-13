@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Fieldnotes | Cedar Loop</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <strong>Fieldnotes</strong>
+      <span>DEV.140 | Week 12</span>
+    </header>
+    <nav aria-label="Trail guide">
+      <a href="#walks">Explore trails</a> · <a href="#plan">Plan a walk</a>
+    </nav>
+    <main>
+      <p class="eyebrow">Weekend walks</p>
+      <h1>Find time for a trail</h1>
+      <p class="intro">Have half an hour? Cedar Loop follows a shaded creek to the lake and back.</p>
+      <img src="./landscape.svg" width="720" height="800"
+           alt="A pine-lined lake below snowcapped peaks at sunrise.">
+      <section id="walks">
+        <h2>Trail guide</h2>
+        <div class="routes">
+          <article class="trail">
+            <h3>Cedar Loop</h3>
+            <p>Follow the creek through cedar shade. Turn back at the lakeside picnic tables.</p>
+            <p class="duration">30 minutes</p>
+            <div class="scale" aria-hidden="true">
+              <span class="bar short"></span>
+            </div>
+          </article>
+          <article class="trail">
+            <h3>North Shore</h3>
+            <p>Walk along the open shoreline to the old fishing pier and back.</p>
+            <p class="duration">50 minutes</p>
+            <div class="scale" aria-hidden="true">
+              <span class="bar medium"></span>
+            </div>
+          </article>
+          <article class="trail">
+            <h3>Summit Spur</h3>
+            <p>Climb the switchbacks for a view of the lake from the ridge.</p>
+            <p class="duration">80 minutes</p>
+            <div class="scale" aria-hidden="true">
+              <span class="bar long"></span>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="plan">
+        <h2>Plan a walk</h2>
+        <p>Use a nickname. Your entries stay on this page.</p>
+        <form id="planner" novalidate>
+          <label for="walker">Walker’s nickname (required)</label>
+          <input id="walker" type="text" autocomplete="off" required aria-describedby="walker-error">
+          <p id="walker-error" class="error" role="alert"></p>
+          <p id="preview" class="preview">Your walk</p>
+          <label for="minutes">Time available in minutes (required)</label>
+          <input id="minutes" type="number" min="1" step="1" value="45" required
+                 aria-describedby="minutes-error">
+          <p id="minutes-error" class="error" role="alert"></p>
+          <button type="submit" id="check">Check Cedar Loop</button>
+          <p id="result" class="result" role="status"></p>
+        </form>
+      </section>
+      <section>
+        <h2>Before you go</h2>
+        <details>
+          <summary>What to pack for Cedar Loop</summary>
+          <p>Bring water and a light layer. A pencil and notebook come in handy for sketching at the lake.</p>
+        </details>
+      </section>
+      <p class="revision"><a href="./case-study.html">How the packing guide changed</a></p>
+    </main>
+    <footer>
+      <p>Fieldnotes is a guide to three fictional trails.</p>
+    </footer>
+  </body>
+</html>
